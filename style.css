@@ -1,0 +1,99 @@
+/* General body styling */
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #1f1f1f, #0f4c75), /* existing gradient */
+    repeating-linear-gradient( 45deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.03) 1px, transparent 1px, transparent 20px);
+    /* subtle check/grid pattern */
+    background-blend-mode: overlay;
+    color: #fff;
+    min-height: 100vh;
+}
+
+
+/* Header styling */
+
+header {
+    background: teal;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Footer styling */
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 0.9rem;
+}
+
+
+/* Container styling */
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 40px 20px;
+    gap: 20px;
+}
+
+
+/* Card styling */
+
+.card {
+    width: 280px;
+    margin: 12px;
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    transition: box-shadow 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+}
+
+
+/* Card hover effect: outside glow/shadow */
+
+.card:hover {
+    box-shadow: 0 20px 40px rgba(0, 255, 255, 0.4), 0 0 20px rgba(0, 255, 255, 0.3);
+    border-color: #00ffff;
+    transform: translateY(-5px);
+}
+
+
+/* Image styling */
+
+img {
+    display: block;
+    margin: auto;
+    border: 3px solid rgb(14, 13, 13);
+    border-radius: 10px;
+    /* Removed hover effect */
+}
+
+
+/* Card text styling */
+
+.card h3 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.card p {
+    text-align: center;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: #ddd;
+}
